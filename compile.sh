@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# Old script
+
 SRC_DIR="src"
 BIN_DIR="bin"
 
