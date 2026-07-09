@@ -96,7 +96,7 @@ public class Parser
 
 	}
 
-	public void parse(String type, String name, int longitude, int latitude, int height)
+	private void parse(String type, String name, int longitude, int latitude, int height)
 	{
 		Coordinates coordinates = Coordinates.create(longitude, latitude, height);
 		Flyable aircraft = AircraftFactory.getAircraftFactory().newAircraft(type, name, coordinates);

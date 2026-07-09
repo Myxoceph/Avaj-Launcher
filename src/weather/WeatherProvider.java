@@ -1,7 +1,6 @@
 package weather;
 
 import java.util.Random;
-
 import aircraft.Coordinates;
 
 public class WeatherProvider

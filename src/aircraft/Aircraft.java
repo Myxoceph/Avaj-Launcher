@@ -3,7 +3,7 @@ package aircraft;
 import simulation.Flyable;
 import utils.Colors;
 
-abstract class Aircraft extends Flyable
+class Aircraft extends Flyable
 {
 	protected long id;
 	protected String name;
@@ -14,6 +14,12 @@ abstract class Aircraft extends Flyable
 		this.id = p_id;
 		this.name = p_name;
 		this.coordinates = p_coordinate;
+	}
+
+	@Override
+	public void updateConditions()
+	{
+		
 	}
 
 	public void conditionMessage(String weather, Aircraft aircraft)
