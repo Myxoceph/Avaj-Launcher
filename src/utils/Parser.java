@@ -11,6 +11,7 @@ import aircraft.AircraftFactory;
 import simulation.Flyable;
 import aircraft.Coordinates;
 import exception.InvalidScenarioException;
+import exception.InvalidFileException;
 
 public class Parser
 {
@@ -37,11 +38,11 @@ public class Parser
 	private void checkFile()
 	{
 		if (this.scenarioFile == null || this.scenarioFile.isEmpty())
-			throw new InvalidScenarioException("Scenario file path is null or empty.");
+			throw new InvalidFileException("Scenario file path is null or empty.");
 
 		File file = new File(this.scenarioFile);
 		if (!file.exists() || !file.isFile())
-			throw new InvalidScenarioException("Scenario file does not exist or is not a valid file.");
+			throw new InvalidFileException("Scenario file does not exist or is not a valid file.");
 		
 		try (BufferedReader reader = new BufferedReader(new FileReader(this.scenarioFile)))
 		{
